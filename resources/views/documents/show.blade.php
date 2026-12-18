@@ -117,7 +117,7 @@
 
                             <h3 class="h6 text-body-secondary mb-2">Description / Remarks</h3>
                             <p class="text-body-secondary mb-2">
-                                T {{ $document->description ?? 'No specific description provided.' }}
+                                {{ $document->description ?? 'No specific description provided.' }}
                             </p>
                         </div>
                     </div>
